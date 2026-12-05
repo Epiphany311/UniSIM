@@ -9,7 +9,7 @@
 [![release](https://img.shields.io/github/v/release/Epiphany311/UniSIM?color=2B57C9&label=release)](https://github.com/Epiphany311/UniSIM/releases/latest)
 [![platform](https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white)](#-支持范围)
 [![framework](https://img.shields.io/badge/LSPosed-8A2BE2)](#-安装)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![license](https://img.shields.io/badge/license-All%20Rights%20Reserved-8B0000)](LICENSE)
 
 </div>
 
@@ -43,6 +43,7 @@ UniSIM 读取运营商 App 的余量查询结果，把**通用流量剩余**、*
 - 四网余量与话费读取，双卡按 SIM 分别识别展示
 - 跟随系统用量自动扣减；固定流量模式校正套餐总额
 - 定向 / 省内流量独立展示，读不到时整格自动隐藏
+- 近 7 天分段环形图，长按分段查看当天日期与用量
 - 每日 20:00 校准提醒（独立开关）；手动数额校正兜底
 
 **界面与附加**
@@ -83,20 +84,10 @@ UniSIM 读取运营商 App 的余量查询结果，把**通用流量剩余**、*
 - Bug 与功能建议：[Issues](https://github.com/Epiphany311/UniSIM/issues)
 - 下载与版本历史：[Releases](https://github.com/Epiphany311/UniSIM/releases/latest)
 
-## 📄 关于本项目
+## 📄 版权与许可
 
-基于 [Lw5959/hyper-china-mobile-usage](https://github.com/Lw5959/hyper-china-mobile-usage) 二次开发，已获原作者许可；上游版权归原作者所有，本项目新增与修改部分采用 [MIT](LICENSE) 许可。
+本项目基于 [Lw5959/hyper-china-mobile-usage](https://github.com/Lw5959/hyper-china-mobile-usage) 二次开发，上游代码著作权归原作者所有。
 
-自动定时刷新受系统省电与后台策略影响，不保证完全稳定；本项目仅供技术学习交流，使用风险由使用者自行承担。
+自当前版本起，本项目新增与修改部分**著作权归 椛见月（Epiphany311）所有，保留所有权利，源码不公开，仅分发编译产物与文档**。禁止反编译、反汇编、二次打包后分发，禁止去除署名后改版分发，禁止用于售卖、付费下载等商业用途；个人免费安装使用、原样转发仓库页面与官方安装包除外。详细条款见 [LICENSE](LICENSE)。
 
-## 🛠 本地构建
-
-JDK 17+、Android SDK Platform 36、Build Tools 37.0.0。
-
-```sh
-export ANDROID_SDK_ROOT=/path/to/android-sdk
-./scripts/test.sh
-./scripts/build.sh unisim
-```
-
-产物在 `dist/`：KSU 模块 ZIP 与可直接安装的 APK 各一份。
+本软件按「现状」提供，不附带任何明示或暗示的担保；使用风险由使用者自行承担。
