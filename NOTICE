@@ -1,0 +1,48 @@
+UniSIM — 版权与第三方声明 / Copyright & Third-Party Notices
+================================================================
+
+一、本项目
+Copyright (c) 2026 椛见月 (Epiphany311). All rights reserved.
+
+本项目以 GNU General Public License v3.0（GPL-3.0）发布，完整许可证文本见同目录 LICENSE 文件。
+
+二、上游项目（MIT License）
+本项目基于 Lw5959/hyper-china-mobile-usage
+（https://github.com/Lw5959/hyper-china-mobile-usage）二次开发。
+上游代码依据 MIT License 授权，其版权与许可声明全文如下：
+
+MIT License
+
+Copyright (c) 2026 lw59
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+三、第三方美术 / 主题资源
+下列资源不属于 GPL-3.0 授权范围，其著作权归原作者或相关权利人所有：
+
+- 桌面时钟动态图标帧（dynamicicons，含时钟秒针相关帧资源）；
+- 徕卡 / Leica 主题（MTZ）及其图标、壁纸、字体、锁屏等素材；
+- 其他随安装包、模块包或主题包分发的第三方素材（以各资源自身的来源与许可为准）。
+
+上述资源仅在权利人授权范围内使用；未经权利人许可，不得单独提取、再分发或用于商业用途。
+如相关权利人认为本项目包含的资源侵犯其权利，请通过 GitHub Issues 联系，我们将在核实后第一时间移除或更换。
+
+四、商标
+Leica / 徕卡、Xiaomi / 小米、HyperOS、MIUI、KernelSU、LSPosed 等名称、标识与商标均归各自权利人所有。
+本项目为非官方爱好者作品，与上述权利人不存在隶属、背书或担保关系。
