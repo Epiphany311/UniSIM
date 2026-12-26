@@ -9,7 +9,7 @@
 [![release](https://img.shields.io/github/v/release/Epiphany311/UniSIM?color=2B57C9&label=release)](https://github.com/Epiphany311/UniSIM/releases/latest)
 [![platform](https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white)](#-支持范围)
 [![framework](https://img.shields.io/badge/LSPosed-8A2BE2)](#-安装)
-[![license](https://img.shields.io/badge/license-All%20Rights%20Reserved-8B0000)](LICENSE)
+[![license](https://img.shields.io/badge/license-GPL--3.0-3DA639)](LICENSE)
 
 </div>
 
@@ -86,8 +86,10 @@ UniSIM 读取运营商 App 的余量查询结果，把**通用流量剩余**、*
 
 ## 📄 版权与许可
 
-本项目基于 [Lw5959/hyper-china-mobile-usage](https://github.com/Lw5959/hyper-china-mobile-usage) 二次开发，上游代码著作权归原作者所有。
+本项目（UniSIM）以 **GNU General Public License v3.0（GPL-3.0）** 开源，完整条款见 [LICENSE](LICENSE)，版权归 椛见月（Epiphany311）所有。
 
-自当前版本起，本项目新增与修改部分**著作权归 椛见月（Epiphany311）所有，保留所有权利，源码不公开，仅分发编译产物与文档**。禁止反编译、反汇编、二次打包后分发，禁止去除署名后改版分发，禁止用于售卖、付费下载等商业用途；个人免费安装使用、原样转发仓库页面与官方安装包除外。详细条款见 [LICENSE](LICENSE)。
+本项目基于 [Lw5959/hyper-china-mobile-usage](https://github.com/Lw5959/hyper-china-mobile-usage) 二次开发，上游代码依据 **MIT License** 授权（`Copyright (c) 2026 lw59`），其版权与许可声明见 [NOTICE](NOTICE)。
+
+> **第三方资源说明**：仓库中可能包含的桌面时钟动态图标帧（dynamicicons）、徕卡 / Leica 主题（MTZ）等美术与主题资源，其著作权归原作者或相关权利人所有，**不随 GPL-3.0 自动授权**；这些资源仅在获得相应授权的范围内使用，如需二次分发或商用，请先取得权利人许可。Leica / 徕卡、小米 / HyperOS 等名称与商标归各自权利人所有，本项目为非官方爱好者作品，与上述厂商无关。
 
 本软件按「现状」提供，不附带任何明示或暗示的担保；使用风险由使用者自行承担。
