@@ -88,7 +88,7 @@ UniSIM 读取运营商 App 的余量查询结果，把**通用流量剩余**、*
 
 本项目（UniSIM）以 **GNU General Public License v3.0（GPL-3.0）** 开源，完整条款见 [LICENSE](LICENSE)，版权归 椛见月（Epiphany311）所有。
 
-本项目基于 [Lw5959/hyper-china-mobile-usage](https://github.com/Lw5959/hyper-china-mobile-usage) 二次开发，上游代码依据 **MIT License** 授权（`Copyright (c) 2026 lw59`），其版权与许可声明见 [NOTICE](NOTICE)。
+项目包含的第三方开源组件及其版权、许可声明，统一见 [NOTICE](NOTICE)。
 
 > **第三方资源说明**：仓库中可能包含的桌面时钟动态图标帧（dynamicicons）、徕卡 / Leica 主题（MTZ）等美术与主题资源，其著作权归原作者或相关权利人所有，**不随 GPL-3.0 自动授权**；这些资源仅在获得相应授权的范围内使用，如需二次分发或商用，请先取得权利人许可。Leica / 徕卡、小米 / HyperOS 等名称与商标归各自权利人所有，本项目为非官方爱好者作品，与上述厂商无关。
 
